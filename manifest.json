@@ -1,0 +1,20 @@
+{
+  "name": "fraud-detection-autoencoder",
+  "version": "1.0.0",
+  "description": "Unsupervised fraud detection using PyOD AutoEncoder and credit card transaction data.",
+  "author": "Gregory Renteria",
+  "license": "MIT",
+  "entry_point": "assignment4.py",
+  "dependencies": {
+    "pandas": ">=2.0.0",
+    "numpy": ">=1.24.0",
+    "matplotlib": ">=3.7.0",
+    "seaborn": ">=0.12.0",
+    "scikit-learn": ">=1.3.0",
+    "pyod": ">=1.1.0"
+  },
+  "python_version": ">=3.9",
+  "scripts": {
+    "run": "python assignment4.py"
+  }
+}
